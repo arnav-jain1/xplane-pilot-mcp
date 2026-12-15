@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "xplane-pilot": {
+      "command": "C:/Projects/xplane-pilot-mcp/.venv/Scripts/python.exe",
+      "args": [
+        "-m",
+        "xplane_pilot_mcp",
+        "--xplane",
+        "C:/Games/X-Plane 12",
+        "--navigation-airport",
+        "KMCI",
+        "--navigation-runway",
+        "01L",
+        "--shared-flight-data",
+        "--observe-after-actions"
+      ],
+      "env": {
+        "AUTOLAND_COCKPIT_URL": ""
+      }
+    }
+  }
+}
